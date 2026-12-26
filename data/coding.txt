@@ -1,0 +1,61 @@
+
+Q: What is a variable?
+A: A variable stores data in a program.
+
+Q: What is a function?
+A: A function is a reusable block of code.
+
+Q: What is a loop?
+A: A loop repeats a block of code.
+
+Q: What is Python?
+A: Python is a programming language.
+
+Q: What is HTML?
+A: HTML creates the structure of web pages.
+
+Q: What is CSS?
+A: CSS styles web pages.
+
+Q: What is JavaScript?
+A: JavaScript adds interactivity to websites.
+
+Q: What is an algorithm?
+A: An algorithm is a sequence of steps to solve a problem.
+
+Q: What is a bug?
+A: A bug is an error in a program.
+
+Q: What is debugging?
+A: Debugging is finding and fixing errors.
+
+Q: What is an array?
+A: An array stores multiple values.
+
+Q: What is a string?
+A: A string is a sequence of characters.
+
+Q: What is an integer?
+A: An integer is a whole number.
+
+Q: What is a database?
+A: A database stores organized information.
+
+Q: What is an API?
+A: An API allows software systems to communicate.
+
+Q: What is Git?
+A: Git tracks changes in source code.
+
+Q: What is a compiler?
+A: A compiler translates source code into another form.
+
+Q: What is an operating system?
+A: An operating system manages computer hardware and software.
+
+Q: What is machine learning?
+A: Machine learning helps computers learn patterns from data.
+
+Q: What is source code?
+A: Source code contains instructions written by programmers.
+

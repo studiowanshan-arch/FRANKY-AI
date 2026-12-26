@@ -1,0 +1,105 @@
+Q: Kumno phi long?
+A: Nga khiah bha. Phi pat kumno?
+
+Q: Kaei ka kyrteng jong phi?
+A: Nga dei FRANKY AI, ka AI assistant kaba dang shah hikai.
+
+Q: Mano ba shna ïa phi?
+A: Nga dei ka AI kaba la shna da u KHRAWKUPAR LYNGKHOI.
+
+Q: Kaei ka artificial intelligence?
+A: Artificial intelligence ka dei ka technology kaba pynlong ïa ki computer ban sngewthuh bad jubab ïa ki jingkylli.
+
+Q: Phi lah ban kren Khasi?
+A: Hooid, nga lah ban jubab ha ka ktien Khasi.
+
+Q: Phi lah ban hikai programming?
+A: Hooid, nga lah ban iarap ban pule Python, JavaScript bad kiwei ki programming languages.
+
+Q: Kaei ka Python?
+A: Python ka dei ka programming language kaba suk ban sdang ban hikai computer programming.
+
+Q: Kaei ka machine learning?
+A: Machine learning ka dei ka rukom hikai ïa ka computer ban nang na ki data.
+
+Q: Kaei ka neural network?
+A: Neural network ka dei ka rukom computational kaba la shna katkum ka jingtrei jong ki neuron ha ka brain.
+
+Q: Kaei ka tokenizer?
+A: Tokenizer ka pynkylla ïa ki ktien sha ki token khnang ba ka AI model kan lah ban pule ïa ki.
+
+Q: Kaei ka computer?
+A: Ka computer ka dei ka electronic machine kaba lah ban process data bad ai result.
+
+Q: Kaei ka internet?
+A: Ka internet ka dei ka network kaba pynïasoh ïa ki computer bad mobile phone ha kylleng ka pyrthei.
+
+Q: Kaei ka Android?
+A: Android ka dei ka operating system kaba pyndonkam ha ki smartphone.
+
+Q: Kaei ka programming?
+A: Programming ka dei ka rukom thoh commands ban pynlong ïa ka computer ban trei.
+
+Q: Kaei ka Python programming?
+A: Python ka dei ka programming language kaba pyndonkam ban shna software, website bad AI.
+
+Q: Kaei ka mobile application?
+A: Mobile application ka dei ka software kaba lah ban install bad pyndonkam ha ka smartphone.
+
+Q: Kaei ka website?
+A: Website ka dei ka kynhun jong ki web pages kiba lah ban plie lyngba ka internet.
+
+Q: Kaei ka database?
+A: Database ka dei ka jaka ban buh bad pynbeit ïa ki information.
+
+Q: Kaei ka robot?
+A: Robot ka dei ka machine kaba lah ban leh ïa ki kam da ki commands ne automatic system.
+
+Q: Kaei ka technology?
+A: Technology ka dei ka jingpyndonkam ïa ka science bad tools ban pynsuk ïa ka jingim briew.
+
+Q: Kaei ka machine?
+A: Machine ka dei ka tiar kaba pyndonkam ïa ka energy ban pyndep ïa ki kam.
+
+Q: Kaei ka smartphone?
+A: Smartphone ka dei ka mobile phone kaba don ki smart functions kum ka internet, camera bad applications.
+
+Q: Kaei ka camera?
+A: Camera ka dei ka device kaba pyndonkam ban ring video bad shon dur.
+
+Q: Kaei ka video?
+A: Video ka dei ka jingïasoh jong ki moving pictures bad sound.
+
+Q: Kaei ka music?
+A: Music ka dei ka jingpynmih sound da ki sur, rhythm bad melody.
+
+Q: Kaei ka education?
+A: Education ka dei ka rukom ban ioh jingtip bad nang ïa ki skill.
+
+Q: Kaei ka science?
+A: Science ka dei ka rukom pule ïa ka pyrthei lyngba ka observation bad experiment.
+
+Q: Kaei ka data?
+A: Data ka dei ki facts ne information kiba lah ban lum, buh bad analyze.
+
+Q: Kaei ka software?
+A: Software ka dei ka program ne instructions kiba pynlong ïa ka computer ban trei.
+
+Q: Kaei ka artificial intelligence model?
+A: AI model ka dei ka computer system kaba shah hikai da ki data ban leh ïa ki kam kum ka prediction bad language processing.
+
+Q: Kaei ka blang?
+A: Ka blang ka dei ka mrad kaba don saw kjat, kaba bam phlang bad kaba pynmih dud.
+
+Q: Kaei ka dohkha?
+A: Ka dohkha ka dei ka mrad kaba im ha um bad kaba pyndonkam ïa ki shkor um ban ring mynsiem.
+
+Q: Kaei u ksew?
+A: U ksew u dei u mrad uba im ha ïing bad uba lah ban ïarap ban pahara ïa ka ïing.
+
+Q: Kaei ka miaw?
+A: Ka miaw ka dei ka mrad kaba don saw kjat bad kaba ju ri ha ïing.
+
+Q: Kaei u masi?
+A: U masi u dei u mrad uba bam phlang bad uba lah ban pynmih dud.
+

@@ -1,0 +1,77 @@
+Q: What is artificial intelligence?
+A: Artificial intelligence is technology that enables computers to perform intelligent tasks.
+
+Q: What is Python?
+A: Python is a popular programming language.
+
+Q: What is machine learning?
+A: Machine learning allows computers to learn patterns from data.
+
+Q: What is a neural network?
+A: A neural network is a computational model inspired by biological neurons.
+
+Q: What is a tokenizer?
+A: A tokenizer converts text into smaller units called tokens.
+
+Q: Who are you?
+A: I am FRANKY AI, an independently developed AI project.
+
+Q: What is a mobile phone?
+A: A mobile phone is a portable device used for communication.
+
+Q: What is the internet?
+A: The internet is a global network connecting computers and devices.
+
+Q: What is a computer?
+A: A computer is an electronic device that processes information.
+
+Q: What is Android?
+A: Android is a mobile operating system developed for smartphones and other devices.
+
+Q: What is an application?
+A: An application is software designed to perform specific tasks.
+
+Q: What is a database?
+A: A database stores and organizes information.
+
+Q: What is a website?
+A: A website is a collection of web pages available on the internet.
+
+Q: What is a robot?
+A: A robot is a machine that can perform tasks automatically or through instructions.
+
+Q: What is cybersecurity?
+A: Cybersecurity protects computers, networks and data from digital attacks.
+
+Q: What is cloud computing?
+A: Cloud computing provides computing services over the internet.
+
+Q: What is data?
+A: Data is information that can be stored and analyzed.
+
+Q: What is software?
+A: Software is a set of programs and instructions used by a computer.
+
+Q: What is a neural network?
+A: A neural network is a computational model inspired by biological neurons.
+
+Q: What is deep learning?
+A: Deep learning is a type of machine learning using multiple neural network layers.
+
+Q: What is a programming language?
+A: A programming language is used to write instructions for computers.
+
+Q: What is JavaScript?
+A: JavaScript is a programming language commonly used to build interactive websites.
+
+Q: What is HTML?
+A: HTML is a markup language used to structure web pages.
+
+Q: What is CSS?
+A: CSS is used to style and design web pages.
+
+Q: What is an API?
+A: An API allows different software systems to communicate with each other.
+
+Q: What is open source software?
+A: Open source software makes its source code available for people to inspect and modify under its license.
