@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
-from engine import answer_question
+from api.engine import answer_question
 
 app = FastAPI(
     title="FRANKY AI API",
