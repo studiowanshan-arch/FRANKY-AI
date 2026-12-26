@@ -5,30 +5,148 @@ import urllib.request
 import urllib.parse
 from pathlib import Path
 
+import torch
+
 BASE = Path(__file__).resolve().parent.parent
 DATA = BASE / "data"
 DICTIONARY = BASE / "language" / "khasi_english.json"
 
-sys.path.insert(0, str(BASE / "internet"))
-from search import search_web
+MODEL_PATH = BASE / "model" / "FRANKY_AI_TORCHSCRIPT.pt"
+VOCAB_PATH = BASE / "model" / "FRANKY_AI_VOCAB.json"
 
-# Load local Q&A database
+# ---------------------------------
+# LOAD TORCHSCRIPT MODEL
+# ---------------------------------
+
+device = torch.device("cpu")
+model = None
+vocab = {}
+id_to_token = {}
+model_ready = False
+model_error = None
+
+try:
+    with open(VOCAB_PATH, "r", encoding="utf-8") as f:
+        vocab = json.load(f)
+
+    id_to_token = {
+        int(token_id): token
+        for token, token_id in vocab.items()
+    }
+
+    model = torch.jit.load(
+        str(MODEL_PATH),
+        map_location=device
+    )
+
+    model.eval()
+    model_ready = True
+
+    print("FRANKY AI TORCHSCRIPT LOADED!")
+    print("Vocabulary size:", len(vocab))
+
+except Exception as error:
+    model_error = str(error)
+    print("FRANKY AI MODEL LOAD ERROR:", model_error)
+
+
+# ---------------------------------
+# TOKENIZER
+# ---------------------------------
+
+def encode_text(text):
+    tokens = text.lower().split()
+
+    return [
+        vocab.get(token, vocab.get("<UNK>", 1))
+        for token in tokens
+    ]
+
+
+def decode_tokens(token_ids):
+    return " ".join(
+        id_to_token.get(int(token_id), "<UNK>")
+        for token_id in token_ids
+    )
+
+
+# ---------------------------------
+# MODEL TEST FUNCTION
+# ---------------------------------
+
+def test_model(text):
+    if not model_ready:
+        return {
+            "status": "error",
+            "message": model_error or "Model not loaded"
+        }
+
+    token_ids = encode_text(text)
+
+    if not token_ids:
+        return {
+            "status": "error",
+            "message": "Input is empty"
+        }
+
+    token_ids = token_ids[:512]
+
+    input_tensor = torch.tensor(
+        [token_ids],
+        dtype=torch.long,
+        device=device
+    )
+
+    with torch.inference_mode():
+        output = model(input_tensor)
+
+    predicted_ids = output.argmax(dim=-1)[0].tolist()
+
+    return {
+        "status": "success",
+        "input_tokens": token_ids,
+        "predicted_tokens": predicted_ids,
+        "prediction": decode_tokens(predicted_ids)
+    }
+
+
+# ---------------------------------
+# LOAD LOCAL Q&A DATABASE
+# ---------------------------------
+
 knowledge = []
 
 for file in DATA.glob("*.txt"):
     content = file.read_text(encoding="utf-8")
+
     pairs = re.findall(
         r"Q:\s*(.*?)\s*\nA:\s*(.*?)(?=\nQ:|\Z)",
         content,
         re.S | re.I
     )
-    for question, answer in pairs:
-        knowledge.append((question.strip(), answer.strip()))
 
-# Load Khasi-English dictionary
+    for question, answer in pairs:
+        knowledge.append(
+            (question.strip(), answer.strip())
+        )
+
+
+# ---------------------------------
+# LOAD KHASI-ENGLISH DICTIONARY
+# ---------------------------------
+
 khasi_dictionary = json.loads(
     DICTIONARY.read_text(encoding="utf-8")
 )
+
+
+# ---------------------------------
+# INTERNET SEARCH
+# ---------------------------------
+
+sys.path.insert(0, str(BASE / "internet"))
+from search import search_web
+
 
 STOP_WORDS = {
     "what", "is", "a", "an", "the", "who", "how", "why",
@@ -39,10 +157,12 @@ STOP_WORDS = {
     "kya", "hai", "kaise", "aur", "mein", "kaun"
 }
 
+
 def normalize(text):
     text = text.lower()
     text = re.sub(r"[^\w\s]", "", text)
     return " ".join(text.split())
+
 
 def similarity(a, b):
     words_a = set(normalize(a).split()) - STOP_WORDS
@@ -53,18 +173,23 @@ def similarity(a, b):
 
     return len(words_a & words_b) / len(words_a)
 
+
 def translate_question(question):
     key = normalize(question)
     return khasi_dictionary.get(key, question)
 
+
 def translate_to_khasi(text):
-    url = "https://translate.googleapis.com/translate_a/single?" + urllib.parse.urlencode({
-        "client": "gtx",
-        "sl": "en",
-        "tl": "kha",
-        "dt": "t",
-        "q": text
-    })
+    url = (
+        "https://translate.googleapis.com/translate_a/single?"
+        + urllib.parse.urlencode({
+            "client": "gtx",
+            "sl": "en",
+            "tl": "kha",
+            "dt": "t",
+            "q": text
+        })
+    )
 
     request = urllib.request.Request(
         url,
@@ -72,11 +197,21 @@ def translate_to_khasi(text):
     )
 
     with urllib.request.urlopen(request, timeout=20) as response:
-        result = json.loads(response.read().decode("utf-8"))
+        result = json.loads(
+            response.read().decode("utf-8")
+        )
 
-    return "".join(part[0] for part in result[0] if part[0])
+    return "".join(
+        part[0] for part in result[0] if part[0]
+    )
+
+
+# ---------------------------------
+# MAIN FRANKY AI ANSWER ENGINE
+# ---------------------------------
 
 def answer_question(question):
+
     # 1. Search local knowledge
     best_answer = ""
     best_score = 0
@@ -96,7 +231,7 @@ def answer_question(question):
             "results": []
         }
 
-    # 2. Search internet if local answer is unavailable
+    # 2. Search internet
     try:
         english_query = translate_question(question)
         results = search_web(english_query)
